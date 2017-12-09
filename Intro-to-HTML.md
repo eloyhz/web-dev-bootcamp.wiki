@@ -12,8 +12,13 @@
 * Allowed publishing and exchanging of scientific and technical documents
 * Allowed electronic linking of documents via hyperlinks
 
+## The general rule
+
+`<tagName> Some Content </tagName>`
+
 ### Resources
 * The first web site: [http://info.cern.ch/](http://info.cern.ch/hypertext/WWW/TheProject.html)
 * The first website using the [line-mode browser simulator](http://line-mode.cern.ch/www/hypertext/WWW/TheProject.html)
+* [MDN's Introduction to HTML](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML)
 * [The Structure, Format, Content, and Style of a 
 Journal-Style Scientific Paper](http://abacus.bates.edu/~ganderso/biology/resources/writing/HTWsections.html)
