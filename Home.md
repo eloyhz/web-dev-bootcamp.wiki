@@ -3,7 +3,7 @@
 This is a wiki about the [The Web Developer Bootcamp](https://www.udemy.com/the-web-developer-bootcamp) course at Udemy by Colt Steele.
 
 1. Introduction to this Course
-1. [Introduction to Front End Development](Intro Front End)
+1. [Introduction to Front End Development][Intro Front End](Intro Front End)
 1. Introduction to HTML
 1. Intermediate HTML
 1. Introduction to CSS
