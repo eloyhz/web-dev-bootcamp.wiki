@@ -16,6 +16,20 @@
 
 `<tagName> Some Content </tagName>`
 
+## HTML document boilerplate
+```HTML
+<!DOCTYPE html>
+<html>
+<head>
+<!-- Our metadata goes here -->
+  <title></title>
+</head>
+<body>
+<!-- Our content goes here -->
+</body>
+</html>
+``` 
+
 ### Resources
 * The first web site: [http://info.cern.ch/](http://info.cern.ch/hypertext/WWW/TheProject.html)
 * The first website using the [line-mode browser simulator](http://line-mode.cern.ch/www/hypertext/WWW/TheProject.html)
