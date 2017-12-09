@@ -1,0 +1,19 @@
+# Intro HTML
+
+## Objectives
+* Write simple HTML documents (properly structured)
+* Understand the difference between closing and self-closing tags
+* Write tags with attributes
+* Use MDN as a reference
+* Given an image, write the corresponding HTML
+
+## History of HTML
+* Created in 1989/1990
+* Allowed publishing and exchanging of scientific and technical documents
+* Allowed electronic linking of documents via hyperlinks
+
+### Resources
+* The first web site: [http://info.cern.ch/](http://info.cern.ch/hypertext/WWW/TheProject.html)
+* The first website using the [line-mode browser simulator](http://line-mode.cern.ch/www/hypertext/WWW/TheProject.html)
+* [The Structure, Format, Content, and Style of a 
+Journal-Style Scientific Paper](http://abacus.bates.edu/~ganderso/biology/resources/writing/HTWsections.html)
