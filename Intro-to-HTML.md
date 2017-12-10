@@ -30,9 +30,33 @@
 </html>
 ``` 
 
+## Basic tags
+* Headings
+* Paragraphs
+* Strong and emphasis
+
+## Lists
+* Ordered lists
+* Unordered lists
+* Nested lists
+
+## Divs and spans
+* Div is a block-level generic container 
+* Span is an inline-level container
+* Both group elements
+
+## Attributes
+* Adding additional information to elements
+* Syntax `<tag name="value">Contents</tag>
+* Examples with images, links (absolute/relative path)
+
 ### Resources
 * The first web site: [http://info.cern.ch/](http://info.cern.ch/hypertext/WWW/TheProject.html)
 * The first website using the [line-mode browser simulator](http://line-mode.cern.ch/www/hypertext/WWW/TheProject.html)
 * [MDN's Introduction to HTML](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML)
 * [The Structure, Format, Content, and Style of a 
 Journal-Style Scientific Paper](http://abacus.bates.edu/~ganderso/biology/resources/writing/HTWsections.html)
+* [MDN attribute reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes)
+* [Lorem Ipsum](https://www.lipsum.com/)
+
+[Home](Home)
