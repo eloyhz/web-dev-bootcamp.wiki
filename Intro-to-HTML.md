@@ -58,6 +58,3 @@
 Journal-Style Scientific Paper](http://abacus.bates.edu/~ganderso/biology/resources/writing/HTWsections.html)
 * [MDN attribute reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes)
 * [Lorem Ipsum](https://www.lipsum.com/)
-
----
-[Go to Home](Home)
