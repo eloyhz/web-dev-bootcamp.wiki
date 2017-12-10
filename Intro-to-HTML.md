@@ -1,4 +1,4 @@
-# Intro HTML
+# Introduction to HTML
 
 ## Objectives
 * Write simple HTML documents (properly structured)
