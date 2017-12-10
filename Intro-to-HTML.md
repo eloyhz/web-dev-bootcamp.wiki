@@ -60,4 +60,3 @@ Journal-Style Scientific Paper](http://abacus.bates.edu/~ganderso/biology/resour
 * [Lorem Ipsum](https://www.lipsum.com/)
 
 [Go to Home](Home)
-[Introduction to Front End Development](Intro-Front-End)
