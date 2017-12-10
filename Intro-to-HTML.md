@@ -59,4 +59,5 @@ Journal-Style Scientific Paper](http://abacus.bates.edu/~ganderso/biology/resour
 * [MDN attribute reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes)
 * [Lorem Ipsum](https://www.lipsum.com/)
 
+---
 [Go to Home](Home)
