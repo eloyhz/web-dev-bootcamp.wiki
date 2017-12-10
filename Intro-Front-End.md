@@ -47,3 +47,6 @@
 
 ### Resources
 * [A codepen by Colt](https://codepen.io/Colt/pen/WQQVvE)
+
+---
+[Go to Home](Home)
