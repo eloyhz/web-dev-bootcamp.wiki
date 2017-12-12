@@ -8,7 +8,7 @@ This is a wiki about the [The Web Developer Bootcamp](https://www.udemy.com/the-
 1. [Introduction to Front End Development](Intro-Front-End)
 1. [Introduction to HTML](Intro-to-HTML)
 1. [Intermediate HTML](Intermediate-HTML)
-1. Introduction to CSS
+1. [Introduction to CSS](Intro-CSS)
 1. Intermediate CSS
 1. Bootstrap
 1. Introduction to JavaScript
