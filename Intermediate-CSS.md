@@ -11,7 +11,6 @@
 * Minimalist Blog Site
 
 ## Basic text and fonts properties
-* 
 * `font-size`
 * `font-weight`
 * `line-height`
@@ -27,12 +26,11 @@ standard _box model_.
 Each box has four edges: the *margin edge*, *border edge*, *padding edge*
 and *content edge*." -MDN
 
-
-* Padding: Space between content and border.
+* Content
+* Padding
 * Margin
 * Border
 
-## Creating a Tic Tac Toe Board
 
 ## Resources
 * [CSS Font Stack](https://www.cssfontstack.com/)
