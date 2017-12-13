@@ -28,7 +28,7 @@ Each box has four edges: the *margin edge*, *border edge*, *padding edge*
 and *content edge*." -MDN
 
 
-* Padding
+* Padding: Space between content and border.
 * Margin
 * Border
 
@@ -37,3 +37,4 @@ and *content edge*." -MDN
 ## Resources
 * [CSS Font Stack](https://www.cssfontstack.com/)
 * [Google Fonts](https://fonts.google.com/)
+* [Simple Styles for `<hr>`'s](https://css-tricks.com/examples/hrs/)
